@@ -1,0 +1,734 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aamin Khan — Accounts, Advanced Excel, MIS & Business Operations</title>
+  <meta name="description" content="Interactive 3D motion-graphics portfolio and video resume of Aamin Khan — 4+ years experience in Wholesale Sales, Billing, Accounts, Advanced Excel (92% A+), TallyPrime (91% A+), and MIS Reporting." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body class="mode-cinema">
+  <!-- Ambient Background Layers -->
+  <div class="ambient-canvas" aria-hidden="true">
+    <div class="ambient-glow ambient-glow--top"></div>
+    <div class="ambient-glow ambient-glow--bottom"></div>
+    <div class="ambient-grid"></div>
+  </div>
+
+  <!-- Top Minimal Header -->
+  <header class="topbar">
+    <div class="topbar__brand" id="brandHome" role="button" tabindex="0" title="Return to Opening Scene">
+      <span class="squircle-mini">
+        <svg viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <path d="M7.5 25.5L13 10.5L18.5 25.5M10 20.5H16M21.5 10.5V25.5M21.5 18.5L28.5 10.5M23.5 16.5L29 25.5" stroke="#1877F2" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </span>
+      <span class="topbar__title">Aamin Khan</span>
+      <span class="topbar__role-pill">Accounts • Excel • MIS</span>
+    </div>
+
+    <div class="topbar__actions">
+      <button class="pill-btn pill-btn--ghost" id="btnSwitchMode" type="button">
+        <span class="mode-dot"></span>
+        <span id="btnSwitchModeLabel">Interactive View</span>
+      </button>
+      <a class="pill-btn pill-btn--primary" href="#contact-finale" id="btnHireMe">
+        <span>Contact</span>
+        <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+          <path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+    </div>
+  </header>
+
+  <!-- =========================================================
+       CINEMA REEL STAGE (Auto-Playing Motion Graphics Resume)
+       ========================================================= -->
+  <main id="cinemaStage" class="cinema-stage" aria-label="Animated Video Resume">
+
+    <!-- Persistent Floating Avatar Status Pill (Shown on scenes 2-6) -->
+    <div class="floating-avatar-pill" id="floatingAvatarPill" aria-hidden="true">
+      <div class="floating-avatar-pill__ring">
+        <img src="./assets/aamin-avatar-badge.jpg" alt="Aamin Khan 3D Avatar" />
+      </div>
+      <div class="floating-avatar-pill__tag">
+        <span class="status-dot"></span>
+        <span class="floating-avatar-pill__name">Aamin Khan</span>
+        <span class="floating-avatar-pill__status" id="avatarStatusText">is ready to contribute</span>
+      </div>
+    </div>
+
+    <!-- SCENE 1: KINETIC BRAND & 3D AVATAR REVEAL -->
+    <section class="scene scene--active" data-scene="0" id="scene-0">
+      <div class="scene-1-wrap">
+        <div class="hero-squircle-stage">
+          <div class="hero-squircle tilt-3d" id="heroSquircle">
+            <svg viewBox="0 0 100 100" fill="none" aria-hidden="true">
+              <path d="M22 68L37 32L52 68M28 56H46M60 32V68M60 51L78 32M66 46L79 68" stroke="#1877F2" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+        </div>
+
+        <div class="kinetic-intro">
+          <h1 class="kinetic-headline">
+            <span class="word-reveal" style="--d:0.15s">Aamin</span>
+            <span class="inline-avatar-badge word-reveal" style="--d:0.35s">
+              <img src="./assets/aamin-avatar-3d-cutout.png" alt="Aamin Khan 3D Avatar" />
+            </span>
+            <span class="word-reveal" style="--d:0.55s">Khan</span>
+          </h1>
+          <p class="kinetic-sub word-reveal" style="--d:0.75s">
+            Accounts <span class="sep">•</span> Advanced Excel <span class="sep">•</span> MIS &amp; Business Operations
+          </p>
+          <p class="kinetic-tagline word-reveal" style="--d:0.9s">
+            Turning Business Data into Meaningful Information
+          </p>
+
+          <div class="instant-metrics word-reveal" style="--d:1.05s">
+            <div class="metric-chip">
+              <strong>4+ Yrs</strong>
+              <span>Experience</span>
+            </div>
+            <div class="metric-chip">
+              <strong>92% A+</strong>
+              <span>Advanced Excel</span>
+            </div>
+            <div class="metric-chip">
+              <strong>91% A+</strong>
+              <span>TallyPrime</span>
+            </div>
+            <div class="metric-chip">
+              <strong>45 WPM</strong>
+              <span>English Typing</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCENE 2: PROMPT PILL & EXECUTIVE SUMMARY -->
+    <section class="scene" data-scene="1" id="scene-1">
+      <div class="scene-center-col">
+        <div class="prompt-pill tilt-3d">
+          <span class="prompt-pill__plus">+</span>
+          <span class="prompt-pill__text" id="promptTypedText">Find a reliable Accounts, Excel &amp; MIS professional</span>
+          <span class="prompt-pill__caret"></span>
+          <span class="prompt-pill__send" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+              <path d="M8 12.5V3.5M8 3.5L4 7.5M8 3.5L12 7.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+        </div>
+
+        <div class="chat-stack">
+          <div class="chat-bubble chat-bubble--1">
+            4+ years across <strong>wholesale sales, billing, customer handling</strong> &amp; <strong>stone export operations</strong>.
+          </div>
+          <div class="chat-bubble chat-bubble--2">
+            Hands-on in <strong>purchase invoice processing</strong>, <strong>digital records</strong>, banking support &amp; <strong>2 years staff supervision</strong>.
+          </div>
+          <div class="chat-bubble chat-bubble--3 chat-bubble--accent">
+            IT-World A+ certified in <strong>Advanced Excel (92%)</strong>, <strong>TallyPrime (91%)</strong> &amp; <strong>45 WPM Typing</strong>.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCENE 3: VERIFIED EXPERIENCE TIMELINE -->
+    <section class="scene" data-scene="2" id="scene-2">
+      <div class="scene-header-block">
+        <h2 class="kinetic-headline kinetic-headline--md">
+          Experience that
+          <span class="inline-3d-icon inline-3d-icon--blue" aria-hidden="true">
+            <svg viewBox="0 0 28 28" fill="none">
+              <rect x="4" y="7" width="20" height="15" rx="3.5" fill="#1877F2"/>
+              <path d="M10 7V5.5C10 4.67 10.67 4 11.5 4H16.5C17.33 4 18 4.67 18 5.5V7" stroke="#1877F2" stroke-width="2.2"/>
+              <path d="M4 13H24" stroke="#DBEAFE" stroke-width="1.8"/>
+            </svg>
+          </span>
+          bridges sales &amp; export
+        </h2>
+      </div>
+
+      <div class="exp-grid">
+        <article class="glass-card exp-card exp-card--1 tilt-3d">
+          <div class="exp-card__top">
+            <span class="badge badge--blue">1+ Year • Current</span>
+            <span class="badge badge--neutral">Granite &amp; Marble Export</span>
+          </div>
+          <h3>Sahil Imports and Exports</h3>
+          <p class="exp-card__role">Office Support – Accounts &amp; Business Operations</p>
+          <ul class="clean-list">
+            <li>Purchase invoice processing &amp; supplier records</li>
+            <li>Routine accounting data entry &amp; banking support</li>
+            <li>Export documentation &amp; digital record management</li>
+            <li>Daily office operations &amp; online business presence</li>
+          </ul>
+        </article>
+
+        <article class="glass-card exp-card exp-card--2 tilt-3d">
+          <div class="exp-card__top">
+            <span class="badge badge--emerald">Feb 2020 – Jan 2024 • 4 Yrs</span>
+            <span class="badge badge--neutral">Jhunjhunu, Rajasthan</span>
+          </div>
+          <h3>Gulshan Manufacturing</h3>
+          <p class="exp-card__role">Sales &amp; Billing • Wholesale &amp; Manufacturing</p>
+          <ul class="clean-list">
+            <li>Wholesale customer enquiries &amp; order coordination</li>
+            <li>Customer bill preparation &amp; transaction records</li>
+            <li>Daily showroom coordination &amp; client retention</li>
+            <li><strong>Supervised staff during final 2 years</strong></li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- SCENE 4: LIVE EXCEL MIS & INVENTORY DASHBOARD (SAMPLE DEMO) -->
+    <section class="scene" data-scene="3" id="scene-3">
+      <div class="scene-header-block">
+        <h2 class="kinetic-headline kinetic-headline--md">
+          Excel that
+          <span class="inline-3d-icon inline-3d-icon--emerald" aria-hidden="true">
+            <svg viewBox="0 0 28 28" fill="none">
+              <rect x="4" y="4" width="20" height="20" rx="5" fill="#10B981"/>
+              <path d="M9 19V14M14 19V9M19 19V12" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round"/>
+            </svg>
+          </span>
+          turns rows into clarity
+        </h2>
+        <div class="demo-disclaimer">
+          <span class="demo-dot"></span>
+          Practical Portfolio Demo (Projects 01 &amp; 04) • Illustrative Sample Dataset Only
+        </div>
+      </div>
+
+      <div class="dashboard-mockup glass-card tilt-3d">
+        <div class="dash-toolbar">
+          <div class="dash-tabs" id="cinemaDashTabs">
+            <span class="dash-tab dash-tab--active">Sales MIS (Project 01)</span>
+            <span class="dash-tab">Inventory Stock (Project 04)</span>
+          </div>
+          <div class="dash-pills">
+            <span class="mini-tag">PivotTables</span>
+            <span class="mini-tag">VLOOKUP</span>
+            <span class="mini-tag">Target vs Actual</span>
+          </div>
+        </div>
+
+        <div class="dash-body">
+          <div class="dash-kpis">
+            <div class="dash-kpi">
+              <span class="dash-kpi__label">Sample Monthly Sales</span>
+              <strong class="dash-kpi__val">₹12.40L</strong>
+              <span class="dash-kpi__delta">Target: ₹12.00L (103%)</span>
+            </div>
+            <div class="dash-kpi">
+              <span class="dash-kpi__label">Active Products</span>
+              <strong class="dash-kpi__val">18 SKUs</strong>
+              <span class="dash-kpi__delta">100% Stock Tracked</span>
+            </div>
+            <div class="dash-kpi">
+              <span class="dash-kpi__label">Closing Stock Ready</span>
+              <strong class="dash-kpi__val">1,420 Units</strong>
+              <span class="dash-kpi__delta">Opening + Purchase − Sales</span>
+            </div>
+          </div>
+
+          <div class="dash-charts-row">
+            <div class="chart-panel">
+              <div class="chart-panel__head">
+                <span>Monthly Target vs Achievement (Sample)</span>
+                <span class="mono">Pivot Chart</span>
+              </div>
+              <div class="bar-chart">
+                <div class="bar-col">
+                  <div class="bar-track"><div class="bar-fill" style="--h:72%"></div></div>
+                  <span>Jan</span>
+                </div>
+                <div class="bar-col">
+                  <div class="bar-track"><div class="bar-fill" style="--h:84%"></div></div>
+                  <span>Feb</span>
+                </div>
+                <div class="bar-col">
+                  <div class="bar-track"><div class="bar-fill" style="--h:78%"></div></div>
+                  <span>Mar</span>
+                </div>
+                <div class="bar-col">
+                  <div class="bar-track"><div class="bar-fill bar-fill--accent" style="--h:94%"></div></div>
+                  <span>Apr</span>
+                </div>
+                <div class="bar-col">
+                  <div class="bar-track"><div class="bar-fill" style="--h:88%"></div></div>
+                  <span>May</span>
+                </div>
+                <div class="bar-col">
+                  <div class="bar-track"><div class="bar-fill bar-fill--accent" style="--h:96%"></div></div>
+                  <span>Jun</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="table-panel">
+              <div class="chart-panel__head">
+                <span>Sample Inventory Reconciliation</span>
+                <span class="mono">Conditional Format</span>
+              </div>
+              <table class="mini-table">
+                <thead>
+                  <tr>
+                    <th>Product</th>
+                    <th>Opening</th>
+                    <th>Purchase</th>
+                    <th>Sales</th>
+                    <th>Closing</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Granite Slab A</td>
+                    <td class="mono">420</td>
+                    <td class="mono">+180</td>
+                    <td class="mono">-210</td>
+                    <td class="mono status-ok">390</td>
+                  </tr>
+                  <tr>
+                    <td>Marble Tile B</td>
+                    <td class="mono">650</td>
+                    <td class="mono">+200</td>
+                    <td class="mono">-310</td>
+                    <td class="mono status-ok">540</td>
+                  </tr>
+                  <tr>
+                    <td>Wholesale Unit C</td>
+                    <td class="mono">510</td>
+                    <td class="mono">+140</td>
+                    <td class="mono">-160</td>
+                    <td class="mono status-ok">490</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCENE 5: PURCHASE INVOICES & TALLYPRIME WORKFLOW (SAMPLE DEMO) -->
+    <section class="scene" data-scene="4" id="scene-4">
+      <div class="scene-header-block">
+        <h2 class="kinetic-headline kinetic-headline--md">
+          Accounts that
+          <span class="inline-3d-icon inline-3d-icon--indigo" aria-hidden="true">
+            <svg viewBox="0 0 28 28" fill="none">
+              <rect x="5" y="4" width="18" height="20" rx="4" fill="#4F46E5"/>
+              <path d="M9 10H19M9 14H19M9 18H15" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/>
+            </svg>
+          </span>
+          keep ledgers clean
+        </h2>
+        <div class="demo-disclaimer">
+          <span class="demo-dot"></span>
+          Practical Portfolio Demo (Projects 02 &amp; 03) • Illustrative Sample Dataset Only
+        </div>
+      </div>
+
+      <div class="workflow-split">
+        <div class="glass-card workflow-card tilt-3d">
+          <div class="chart-panel__head">
+            <span>Purchase Invoice Tracker (Project 02)</span>
+            <span class="mini-tag">Digital Records</span>
+          </div>
+          <table class="mini-table">
+            <thead>
+              <tr>
+                <th>Supplier</th>
+                <th>Invoice #</th>
+                <th>Amount</th>
+                <th>Balance</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Aravali Stone Co.</td>
+                <td class="mono">INV-1042</td>
+                <td class="mono">₹1,85,000</td>
+                <td class="mono">₹0</td>
+                <td><span class="pill-status pill-status--paid">Paid</span></td>
+              </tr>
+              <tr>
+                <td>Marwar Minerals</td>
+                <td class="mono">INV-1048</td>
+                <td class="mono">₹94,500</td>
+                <td class="mono">₹24,500</td>
+                <td><span class="pill-status pill-status--part">Partial</span></td>
+              </tr>
+              <tr>
+                <td>Shekhawati Traders</td>
+                <td class="mono">INV-1053</td>
+                <td class="mono">₹62,000</td>
+                <td class="mono">₹62,000</td>
+                <td><span class="pill-status pill-status--open">Pending</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="glass-card workflow-card tilt-3d">
+          <div class="chart-panel__head">
+            <span>TallyPrime Accounting Flow (Project 03)</span>
+            <span class="mini-tag">Voucher Sequence</span>
+          </div>
+          <div class="voucher-steps">
+            <div class="v-step v-step--1">
+              <span class="v-num">01</span>
+              <div>
+                <strong>Ledger Creation</strong>
+                <span>Supplier, Customer &amp; Expense Heads</span>
+              </div>
+              <span class="v-check">✓</span>
+            </div>
+            <div class="v-step v-step--2">
+              <span class="v-num">02</span>
+              <div>
+                <strong>Purchase &amp; Sales Vouchers</strong>
+                <span>Accurate Bill &amp; Quantity Recording</span>
+              </div>
+              <span class="v-check">✓</span>
+            </div>
+            <div class="v-step v-step--3">
+              <span class="v-num">03</span>
+              <div>
+                <strong>Payment &amp; Receipt Vouchers</strong>
+                <span>Bank &amp; Cash Transaction Summaries</span>
+              </div>
+              <span class="v-check">✓</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCENE 6: CERTIFICATIONS, EDUCATION & SKILLS BENTO -->
+    <section class="scene" data-scene="5" id="scene-5">
+      <div class="scene-header-block">
+        <h2 class="kinetic-headline kinetic-headline--md">
+          Certified precision
+          <span class="inline-3d-icon inline-3d-icon--amber" aria-hidden="true">
+            <svg viewBox="0 0 28 28" fill="none">
+              <circle cx="14" cy="12" r="7" fill="#F59E0B"/>
+              <path d="M11 18L9.5 24L14 21.5L18.5 24L17 18" fill="#D97706"/>
+              <path d="M11.5 12L13.2 13.8L16.8 10.2" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+          from day one
+        </h2>
+      </div>
+
+      <div class="cert-bento">
+        <div class="glass-card cert-tile tilt-3d">
+          <span class="cert-score">92%</span>
+          <span class="cert-grade">Grade A+ • IT-World</span>
+          <h3>Advanced Microsoft Excel</h3>
+          <p>VLOOKUP • PivotTables • Pivot Charts • Conditional Formatting • MIS Dashboards</p>
+        </div>
+
+        <div class="glass-card cert-tile tilt-3d">
+          <span class="cert-score">91%</span>
+          <span class="cert-grade">Grade A+ • IT-World</span>
+          <h3>TallyPrime &amp; Accounting</h3>
+          <p>Ledgers • Purchase/Sales Entries • Payment/Receipt Vouchers • Journal &amp; Inventory</p>
+        </div>
+
+        <div class="glass-card cert-tile tilt-3d">
+          <span class="cert-score">45 WPM</span>
+          <span class="cert-grade">Grade A+ • IT-World</span>
+          <h3>Computer English Typing</h3>
+          <p>Fast, accurate documentation • MS Word • MS PowerPoint • Routine Data Entry</p>
+        </div>
+
+        <div class="glass-card cert-tile cert-tile--wide tilt-3d">
+          <div class="edu-split">
+            <div>
+              <span class="badge badge--blue">Education</span>
+              <h3>Bachelor of Arts (B.A.) • 2020 – 2022</h3>
+              <p>Morarka Government College, Jhunjhunu • Pandit Deendayal Upadhyaya Shekhawati University</p>
+            </div>
+            <div class="lang-box">
+              <span class="badge badge--neutral">Languages</span>
+              <p><strong>Hindi:</strong> Native / Fluent</p>
+              <p><strong>English:</strong> Conversational</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCENE 7: FLOATING 3D ORBIT -> DARK OBSIDIAN CLOSING CARD -->
+    <section class="scene scene--dark" data-scene="6" id="scene-6">
+      <div class="finale-orbit" aria-hidden="true">
+        <div class="orbit-item orbit-item--1">Excel 92%</div>
+        <div class="orbit-item orbit-item--2">TallyPrime 91%</div>
+        <div class="orbit-item orbit-item--3">4+ Yrs Exp</div>
+        <div class="orbit-item orbit-item--4">MIS Reports</div>
+      </div>
+
+      <div class="finale-card">
+        <div class="finale-avatar-wrap">
+          <div class="squircle-finale">
+            <img src="./assets/aamin-avatar-badge.jpg" alt="Aamin Khan 3D Avatar" />
+          </div>
+        </div>
+
+        <h2 class="finale-name">AAMIN KHAN</h2>
+        <p class="finale-subtitle">Accounts • Advanced Excel • MIS &amp; Business Operations</p>
+        <p class="finale-quote">“Turning Business Data into Meaningful Information.”</p>
+
+        <div class="finale-roles">
+          <span>MIS Executive</span>
+          <span>Junior Accountant</span>
+          <span>Accounts Assistant</span>
+          <span>Billing Executive</span>
+          <span>Excel Executive</span>
+          <span>Business Operations Executive</span>
+        </div>
+
+        <div class="finale-contacts">
+          <a href="tel:+916375363071" class="contact-pill">
+            <span>📞 +91 6375363071</span>
+          </a>
+          <a href="mailto:khanaamin6375@gmail.com" class="contact-pill">
+            <span>✉️ khanaamin6375@gmail.com</span>
+          </a>
+          <a href="https://www.linkedin.com/in/aaminkhan80b8b0405" target="_blank" rel="noopener noreferrer" class="contact-pill">
+            <span>in /aaminkhan80b8b0405</span>
+          </a>
+          <span class="contact-pill contact-pill--static">
+            <span>📍 Siriyasar Kalan, Jhunjhunu, Rajasthan</span>
+          </span>
+        </div>
+
+        <div class="finale-status">
+          <span class="emerald-pulse"></span>
+          OPEN TO PROFESSIONAL OPPORTUNITIES
+        </div>
+
+        <div class="finale-cta-row">
+          <button class="pill-btn pill-btn--white" id="btnReplayReel" type="button">↻ Replay Video Reel</button>
+          <button class="pill-btn pill-btn--blue-glow" id="btnExploreFull" type="button">Explore Interactive Portfolio</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Floating Cinema Playback Dock -->
+    <nav class="cinema-dock" id="cinemaDock" aria-label="Video Resume Playback Controls">
+      <button class="dock-icon-btn" id="btnPrevScene" type="button" title="Previous Scene" aria-label="Previous Scene">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M10.5 3.5L5.5 8L10.5 12.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+
+      <button class="dock-play-btn" id="btnPlayPause" type="button" title="Play / Pause Reel" aria-label="Play or Pause">
+        <svg id="iconPause" width="16" height="16" viewBox="0 0 16 16" fill="none"><rect x="4" y="3" width="2.8" height="10" rx="1" fill="currentColor"/><rect x="9.2" y="3" width="2.8" height="10" rx="1" fill="currentColor"/></svg>
+        <svg id="iconPlay" width="16" height="16" viewBox="0 0 16 16" fill="none" style="display:none"><path d="M4.5 3.2L12.5 8L4.5 12.8V3.2Z" fill="currentColor"/></svg>
+      </button>
+
+      <button class="dock-icon-btn" id="btnNextScene" type="button" title="Next Scene" aria-label="Next Scene">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M5.5 3.5L10.5 8L5.5 12.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+
+      <div class="dock-chapters" id="dockChapters">
+        <button class="chapter-dot chapter-dot--active" data-goto="0" title="Intro"></button>
+        <button class="chapter-dot" data-goto="1" title="Profile"></button>
+        <button class="chapter-dot" data-goto="2" title="Experience"></button>
+        <button class="chapter-dot" data-goto="3" title="Excel MIS"></button>
+        <button class="chapter-dot" data-goto="4" title="TallyPrime"></button>
+        <button class="chapter-dot" data-goto="5" title="Certifications"></button>
+        <button class="chapter-dot" data-goto="6" title="Contact"></button>
+      </div>
+
+      <div class="dock-progress-wrap">
+        <div class="dock-progress-bar" id="dockProgressBar"></div>
+      </div>
+
+      <span class="dock-timer mono" id="dockTimer">01 / 07</span>
+    </nav>
+  </main>
+
+  <!-- =========================================================
+       INTERACTIVE EXPLORER MODE (Full Clickable Portfolio)
+       ========================================================= -->
+  <div id="interactiveStage" class="interactive-stage" hidden>
+
+    <!-- Hero -->
+    <section class="ix-section ix-hero">
+      <div class="ix-hero__left">
+        <div class="badge badge--blue">Open to Professional Opportunities</div>
+        <h1 class="ix-title">Aamin Khan</h1>
+        <p class="ix-subtitle">Accounts • Advanced Excel • MIS &amp; Business Operations</p>
+        <p class="ix-lead">
+          4+ years in wholesale sales, billing, customer handling &amp; stone export operations—combining daily operational execution with certified Advanced Excel (92% A+) &amp; TallyPrime (91% A+) reporting.
+        </p>
+
+        <div class="ix-cta-row">
+          <button class="pill-btn pill-btn--primary" id="btnWatchReelFromIx" type="button">▶ Watch Motion Reel</button>
+          <a class="pill-btn pill-btn--outline" href="tel:+916375363071">📞 +91 6375363071</a>
+          <button class="pill-btn pill-btn--outline" id="btnCopyEmail" type="button">✉️ Copy Email</button>
+          <a class="pill-btn pill-btn--outline" href="https://www.linkedin.com/in/aaminkhan80b8b0405" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+        </div>
+
+        <div class="ix-stats-strip">
+          <div><strong>4+ Yrs</strong><span>Total Experience</span></div>
+          <div><strong>2 Yrs</strong><span>Staff Supervision</span></div>
+          <div><strong>92% A+</strong><span>Advanced Excel</span></div>
+          <div><strong>91% A+</strong><span>TallyPrime</span></div>
+          <div><strong>45 WPM</strong><span>English Typing</span></div>
+        </div>
+      </div>
+
+      <div class="ix-hero__right">
+        <div class="avatar-3d-frame tilt-3d" id="ixAvatarCard">
+          <div class="avatar-3d-frame__glow"></div>
+          <img src="./assets/aamin-avatar-3d-cutout.png" alt="Aamin Khan 3D Digital Avatar" />
+          <div class="avatar-3d-frame__badge">
+            <span class="status-dot"></span>
+            <span>Jhunjhunu, Rajasthan, India</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section class="ix-section">
+      <div class="ix-section__head">
+        <span class="badge badge--neutral">01. Verified Career Experience</span>
+        <h2>Practical Business &amp; Accounting Operations</h2>
+      </div>
+      <div class="exp-grid">
+        <article class="glass-card exp-card tilt-3d">
+          <div class="exp-card__top">
+            <span class="badge badge--blue">1+ Year • Current</span>
+            <span class="badge badge--neutral">Granite &amp; Marble Export</span>
+          </div>
+          <h3>Sahil Imports and Exports</h3>
+          <p class="exp-card__role">Office Support – Accounts &amp; Business Operations</p>
+          <ul class="clean-list">
+            <li>Processing and recording purchase invoices</li>
+            <li>Maintaining digital business records &amp; structured data</li>
+            <li>Routine accounting data entry &amp; supporting banking activities</li>
+            <li>Organising supplier &amp; purchase information</li>
+            <li>Supporting export documentation, daily office ops &amp; online business presence</li>
+          </ul>
+        </article>
+
+        <article class="glass-card exp-card tilt-3d">
+          <div class="exp-card__top">
+            <span class="badge badge--emerald">Feb 2020 – Jan 2024 • 4 Years</span>
+            <span class="badge badge--neutral">Jhunjhunu, Rajasthan</span>
+          </div>
+          <h3>Gulshan Manufacturing</h3>
+          <p class="exp-card__role">Sales &amp; Billing • Wholesale &amp; Manufacturing</p>
+          <ul class="clean-list">
+            <li>Managed wholesale customer interactions &amp; product enquiries</li>
+            <li>Coordinated orders &amp; assisted customers with product selection</li>
+            <li>Prepared customer bills &amp; maintained transaction records</li>
+            <li>Coordinated daily showroom activities &amp; supervised staff (final 2 years)</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- Interactive Practical Portfolio Demonstrations -->
+    <section class="ix-section">
+      <div class="ix-section__head">
+        <span class="badge badge--blue">02. Practical Portfolio Demonstrations</span>
+        <h2>Interactive Excel MIS &amp; Accounting Workflows</h2>
+        <div class="demo-disclaimer">
+          <span class="demo-dot"></span>
+          All 4 projects below use illustrative sample business datasets to demonstrate technical workflow knowledge—not actual company or client data.
+        </div>
+      </div>
+
+      <div class="ix-demo-controls" id="ixDemoControls">
+        <button class="filter-pill filter-pill--active" data-demo="sales" type="button">Project 01: Sales Dashboard</button>
+        <button class="filter-pill" data-demo="invoices" type="button">Project 02: Purchase Invoices</button>
+        <button class="filter-pill" data-demo="accounting" type="button">Project 03: Accounting Workflow</button>
+        <button class="filter-pill" data-demo="inventory" type="button">Project 04: Inventory Dashboard</button>
+      </div>
+
+      <div class="glass-card ix-demo-stage" id="ixDemoStage">
+        <!-- Dynamically populated by app.js with interactive filters & tables -->
+      </div>
+    </section>
+
+    <!-- Technical Skills & Certifications -->
+    <section class="ix-section">
+      <div class="ix-section__head">
+        <span class="badge badge--neutral">03. Technical Capabilities &amp; Certifications</span>
+        <h2>Certified Skills &amp; Academic Background</h2>
+      </div>
+
+      <div class="cert-bento">
+        <div class="glass-card cert-tile tilt-3d">
+          <span class="cert-score">92%</span>
+          <span class="cert-grade">Grade A+ • IT-World</span>
+          <h3>Advanced Microsoft Excel</h3>
+          <p>VLOOKUP, PivotTables, Pivot Charts, Sorting &amp; Filtering, Conditional Formatting, MIS Dashboards</p>
+        </div>
+        <div class="glass-card cert-tile tilt-3d">
+          <span class="cert-score">91%</span>
+          <span class="cert-grade">Grade A+ • IT-World</span>
+          <h3>TallyPrime &amp; Accounting</h3>
+          <p>Ledgers, Purchase &amp; Sales Entries, Payment &amp; Receipt Vouchers, Journal Entries, Inventory Fundamentals</p>
+        </div>
+        <div class="glass-card cert-tile tilt-3d">
+          <span class="cert-score">45 WPM</span>
+          <span class="cert-grade">Grade A+ • IT-World</span>
+          <h3>MS Office &amp; Typing</h3>
+          <p>Microsoft Word, Excel, PowerPoint, Professional Documentation, Accurate Data Entry</p>
+        </div>
+      </div>
+
+      <div class="glass-card ix-edu-card">
+        <div>
+          <span class="badge badge--blue">Bachelor of Arts (B.A.) • 2020 – 2022</span>
+          <h3>Morarka Government College, Jhunjhunu</h3>
+          <p>Pandit Deendayal Upadhyaya Shekhawati University, Rajasthan</p>
+        </div>
+        <div class="ix-edu-meta">
+          <div><strong>Languages:</strong> Hindi (Native/Fluent) • English (Conversational)</div>
+          <div><strong>Target Roles:</strong> MIS Executive • Junior Accountant • Accounts Assistant • Billing Executive • Excel Executive • Business Operations Executive</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Closing Dark Contact Card -->
+    <section class="ix-section ix-finale" id="contact-finale">
+      <div class="finale-card">
+        <div class="squircle-finale">
+          <img src="./assets/aamin-avatar-badge.jpg" alt="Aamin Khan 3D Avatar" />
+        </div>
+        <h2 class="finale-name">AAMIN KHAN</h2>
+        <p class="finale-subtitle">Accounts • Advanced Excel • MIS &amp; Business Operations</p>
+        <p class="finale-quote">“Turning Business Data into Meaningful Information.”</p>
+        <div class="finale-contacts">
+          <a href="tel:+916375363071" class="contact-pill">📞 +91 6375363071</a>
+          <a href="mailto:khanaamin6375@gmail.com" class="contact-pill">✉️ khanaamin6375@gmail.com</a>
+          <a href="https://www.linkedin.com/in/aaminkhan80b8b0405" target="_blank" rel="noopener noreferrer" class="contact-pill">in /aaminkhan80b8b0405</a>
+          <span class="contact-pill contact-pill--static">📍 Siriyasar Kalan, Jhunjhunu, Rajasthan, India</span>
+        </div>
+        <div class="finale-status">
+          <span class="emerald-pulse"></span>
+          OPEN TO PROFESSIONAL OPPORTUNITIES
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- Toast notification for copy actions -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
