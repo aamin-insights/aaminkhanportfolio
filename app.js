@@ -2,7 +2,7 @@
   const SCENE_DURATIONS = [7000, 9000, 10500, 11000, 10500, 8500, 12000];
   const AVATAR_STATUSES = [
     'is ready to contribute',
-    'summarizes 4+ yrs profile',
+    'summarizes 5+ yrs profile',
     'bridges sales & export ops',
     'builds Excel MIS dashboards',
     'tracks invoices & vouchers',
